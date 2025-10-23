@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Lista de Usuários</title></head>
+<body>
+<h1>logado</h1>
+
+<h1>Usuários</h1>
+<ul>
+    <li th:each="usuario : ${usuarios}">
+        <span th:text="${usuario.name}">Nome</span> -
+        <span th:text="${usuario.email}">Email</span>
+    </li>
+</ul>
+</body>
+</html>
